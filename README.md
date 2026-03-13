@@ -55,7 +55,7 @@ The UI follows a Mac-native editing layout:
 Open the project file:
 
 ```bash
-open /Users/leitong/dev/RippleEdit/RippleEdit.xcodeproj
+open RippleEdit.xcodeproj
 ```
 
 Then choose the `RippleEdit` scheme and run the app.
@@ -63,10 +63,47 @@ Then choose the `RippleEdit` scheme and run the app.
 ### Build From Terminal
 
 ```bash
-cd /Users/leitong/dev/RippleEdit
+git clone https://github.com/shuhari04/RippleEdit.git
+cd RippleEdit
 swift build
 swift run
 ```
+
+## How To Use
+
+1. Launch the app.
+2. Click `Import Video` and choose a screen recording or product demo clip.
+3. Click the `+` button in the toolbar and add a ripple shape:
+   - rounded rectangle
+   - capsule
+   - circle
+4. Drag the ripple in the preview to position it.
+5. Resize it from the selection handle.
+6. Drag the ripple marker in the timeline to adjust when it appears.
+7. Select the ripple and open `Format & Style` to fine tune its appearance.
+8. Click `Export` to render a new MP4 with the ripple overlay burned into the video.
+
+## Inspector Controls
+
+Each ripple can be adjusted with:
+
+- ripple layers
+- layer spacing
+- ripple color
+- propagation distance
+- ripple width
+- edge fade mode
+- edge fade width
+- saturation decay
+- spread speed
+- opacity
+- rounded rectangle corner radius
+
+## Requirements
+
+- macOS 13 or later
+- Xcode 15 or later recommended
+- Swift 5.10 toolchain recommended
 
 ## Notes
 
