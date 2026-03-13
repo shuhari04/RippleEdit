@@ -1,0 +1,24 @@
+name: RippleEdit
+options:
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: 5.10
+    MACOSX_DEPLOYMENT_TARGET: 13.0
+    PRODUCT_BUNDLE_IDENTIFIER: com.leitong.RippleEdit
+    GENERATE_INFOPLIST_FILE: YES
+    INFOPLIST_KEY_NSHighResolutionCapable: YES
+    CODE_SIGN_STYLE: Automatic
+targets:
+  RippleEdit:
+    type: application
+    platform: macOS
+    sources:
+      - path: Sources/RippleEdit
+    settings:
+      base:
+        PRODUCT_NAME: RippleEdit
+        SWIFT_EMIT_LOC_STRINGS: YES
+    scheme:
+      gatherCoverageData: false
+      testTargets: []
